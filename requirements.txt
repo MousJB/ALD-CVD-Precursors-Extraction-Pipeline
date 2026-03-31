@@ -1,0 +1,9 @@
+pandas
+numpy
+tqdm
+PyPDF2
+rdkit
+langchain-ollama
+langchain-core
+scikit-learn
+matplotlib
