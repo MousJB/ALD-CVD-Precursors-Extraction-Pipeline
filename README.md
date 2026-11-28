@@ -61,7 +61,7 @@ pip install -r requirements.txt
 # 2. Run the pipeline
 python main.py
 🎓 Purpose
-This project was developed as a portfolio piece for a VIE Data Engineer position at Air Liquide Laboratories (Yokosuka, Japan) in the Performance Materials group. It demonstrates practical skills in:
+A personal project to practise:
 
 Processing unstructured scientific documents
 Applying LLMs in domain-specific contexts
